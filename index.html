@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AUREVIA Elite Recovery</title>
+
+<style>
+
+
+@keyframes slideshow {
+0% { background-image: url("bg1.jpg"); }
+20% { background-image: url("bg2.jpg"); }
+40% { background-image: url("bg3.jpg"); }
+60% { background-image: url("bg4.jpg"); }
+80% { background-image: url("bg5.jpg"); }
+100% { background-image: url("bg1.jpg"); }
+}
+
+body {
+animation: slideshow 25s infinite;
+background-size: cover;
+background-position: center;
+transition: background-image 1.5s ease-in-out;
+}
+.hero {
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.hero video {
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+.hero-text {
+position:absolute;
+top:40%;
+width:100%;
+text-align:center;
+}
+
+section {
+padding:60px 10%;
+text-align:center;
+}
+
+.cards {
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card {
+background:#1c1c1c;
+padding:20px;
+width:250px;
+border-radius:10px;
+}
+
+button {
+padding:15px 25px;
+background:gold;
+border:none;
+cursor:pointer;
+}
+
+footer {
+background:black;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+<video autoplay muted loop>
+<source src="hero.mp4" type="video/mp4">
+</video>
+
+<div class="hero-text">
+<h1>AUREVIA Elite Recovery</h1>
+<h2>Where Wellness Meets Luxury</h2>
+<button>Book Experience</button>
+</div>
+
+</div>
+
+<section>
+<h2>Signature Rituals</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ice Immersion</h3>
+<p>Cold therapy for elite recovery.</p>
+</div>
+
+<div class="card">
+<h3>Steam Ceremony</h3>
+<p>Luxury detox relaxation ritual.</p>
+</div>
+
+<div class="card">
+<h3>Oxygen Lounge</h3>
+<p>Recharge mind and body.</p>
+</div>
+
+<div class="card">
+<h3>Hydro Recovery</h3>
+<p>Deep water relaxation.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Membership</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Access</h3>
+<p>Monthly recovery sessions.</p>
+</div>
+
+<div class="card">
+<h3>Elite</h3>
+<p>Unlimited luxury wellness.</p>
+</div>
+
+<div class="card">
+<h3>Privé</h3>
+<p>VIP concierge experience.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Reserve Your Experience</h2>
+<button>Contact Concierge</button>
+</section>
+<section>
+<h2>Luxury Experience Gallery</h2>
+
+<video width="300" controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+
+<video width="300" controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+
+<video width="300" controls>
+<source src="video3.mp4" type="video/mp4">
+</video>
+
+</section>
+<section>
+<h2>Visit AUREVIA Elite Recovery</h2>
+
+<p>
+AUREVIA Elite Recovery<br>
+Lucknow, Uttar Pradesh<br>
+Phone: +91 8004522600<br>
+Email: info@aureviarecovery.com
+</p>
+
+</section>
+<footer>
+© AUREVIA Elite Recovery
+</footer>
+
+</body>
+</html>
